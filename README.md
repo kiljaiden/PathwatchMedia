@@ -11,6 +11,10 @@ Una biblioteca de letras, barras, fondos, bordes, sonidos y voces en español qu
 > [!NOTE]
 > **[Descargar la versión 4.0.1](https://github.com/kiljaiden/PathwatchMedia/releases/latest)**
 
+<p align="center">
+  <img src="captura.png" alt="Pathwatch Media en el juego" width="900">
+</p>
+
 ## Funciones
 
 ### Medios
