@@ -1,0 +1,973 @@
+{
+ "voces": [
+  "Laura",
+  "Pablo"
+ ],
+ "frases": [
+  [
+   "Cuenta atrás",
+   "1",
+   "uno"
+  ],
+  [
+   "Cuenta atrás",
+   "2",
+   "dos"
+  ],
+  [
+   "Cuenta atrás",
+   "3",
+   "tres"
+  ],
+  [
+   "Cuenta atrás",
+   "4",
+   "cuatro"
+  ],
+  [
+   "Cuenta atrás",
+   "5",
+   "cinco"
+  ],
+  [
+   "Cuenta atrás",
+   "6",
+   "seis"
+  ],
+  [
+   "Cuenta atrás",
+   "7",
+   "siete"
+  ],
+  [
+   "Cuenta atrás",
+   "8",
+   "ocho"
+  ],
+  [
+   "Cuenta atrás",
+   "9",
+   "nueve"
+  ],
+  [
+   "Cuenta atrás",
+   "10",
+   "diez"
+  ],
+  [
+   "Cuenta atrás",
+   "Pull",
+   "Pull"
+  ],
+  [
+   "Cuenta atrás",
+   "Ya",
+   "Ya"
+  ],
+  [
+   "Cuenta atrás",
+   "Pull10",
+   "Pull en diez"
+  ],
+  [
+   "Cuenta atrás",
+   "Pull5",
+   "Pull en cinco"
+  ],
+  [
+   "Cuenta atrás",
+   "Cancelado",
+   "Pull cancelado"
+  ],
+  [
+   "Mecánicas",
+   "Adds",
+   "Esbirros"
+  ],
+  [
+   "Mecánicas",
+   "AddsPronto",
+   "Esbirros pronto"
+  ],
+  [
+   "Mecánicas",
+   "AoE",
+   "Área"
+  ],
+  [
+   "Mecánicas",
+   "AoEPronto",
+   "Área pronto"
+  ],
+  [
+   "Mecánicas",
+   "Interrumpe",
+   "Interrumpe"
+  ],
+  [
+   "Mecánicas",
+   "Disipa",
+   "Disipa"
+  ],
+  [
+   "Mecánicas",
+   "Purga",
+   "Purga"
+  ],
+  [
+   "Mecánicas",
+   "Aturde",
+   "Aturde"
+  ],
+  [
+   "Mecánicas",
+   "Ralentiza",
+   "Ralentiza"
+  ],
+  [
+   "Mecánicas",
+   "Cambia",
+   "Cambia de objetivo"
+  ],
+  [
+   "Mecánicas",
+   "Foco",
+   "Foco al jefe"
+  ],
+  [
+   "Mecánicas",
+   "Escudo",
+   "Escudo"
+  ],
+  [
+   "Mecánicas",
+   "Bomba",
+   "Bomba"
+  ],
+  [
+   "Mecánicas",
+   "BombaEnTi",
+   "Bomba en ti"
+  ],
+  [
+   "Mecánicas",
+   "EnTi",
+   "En ti"
+  ],
+  [
+   "Mecánicas",
+   "Enfermedad",
+   "Enfermedad"
+  ],
+  [
+   "Mecánicas",
+   "Maldicion",
+   "Maldición"
+  ],
+  [
+   "Mecánicas",
+   "Veneno",
+   "Veneno"
+  ],
+  [
+   "Mecánicas",
+   "Magia",
+   "Magia"
+  ],
+  [
+   "Mecánicas",
+   "Fase",
+   "Cambio de fase"
+  ],
+  [
+   "Mecánicas",
+   "FasePronto",
+   "Fase pronto"
+  ],
+  [
+   "Mecánicas",
+   "Enrage",
+   "Enfurecido"
+  ],
+  [
+   "Mecánicas",
+   "Berserk",
+   "Rabia pronto"
+  ],
+  [
+   "Mecánicas",
+   "Soak",
+   "Absorbe"
+  ],
+  [
+   "Mecánicas",
+   "Rayo",
+   "Rayo"
+  ],
+  [
+   "Mecánicas",
+   "Aliento",
+   "Aliento"
+  ],
+  [
+   "Mecánicas",
+   "Fuego",
+   "Fuego"
+  ],
+  [
+   "Mecánicas",
+   "Hielo",
+   "Hielo"
+  ],
+  [
+   "Mecánicas",
+   "Veneno2",
+   "Charco de veneno"
+  ],
+  [
+   "Mecánicas",
+   "Charco",
+   "Charco"
+  ],
+  [
+   "Mecánicas",
+   "Miedo",
+   "Miedo"
+  ],
+  [
+   "Mecánicas",
+   "Silencio",
+   "Silencio"
+  ],
+  [
+   "Mecánicas",
+   "Control",
+   "Control mental"
+  ],
+  [
+   "Mecánicas",
+   "Explosion",
+   "Explosión"
+  ],
+  [
+   "Mecánicas",
+   "Remolino",
+   "Torbellino"
+  ],
+  [
+   "Mecánicas",
+   "Carga",
+   "Carga"
+  ],
+  [
+   "Mecánicas",
+   "Salto",
+   "Salto"
+  ],
+  [
+   "Mecánicas",
+   "Empuje",
+   "Empuje"
+  ],
+  [
+   "Mecánicas",
+   "Atraccion",
+   "Atracción"
+  ],
+  [
+   "Mecánicas",
+   "Sangrado",
+   "Sangrado"
+  ],
+  [
+   "Mecánicas",
+   "Acumula",
+   "Acumulaciones"
+  ],
+  [
+   "Posición",
+   "Muevete",
+   "Muévete"
+  ],
+  [
+   "Posición",
+   "Corre",
+   "Corre"
+  ],
+  [
+   "Posición",
+   "Sal",
+   "Sal fuera"
+  ],
+  [
+   "Posición",
+   "Entra",
+   "Entra"
+  ],
+  [
+   "Posición",
+   "Separaos",
+   "Separaos"
+  ],
+  [
+   "Posición",
+   "Juntaos",
+   "Juntaos"
+  ],
+  [
+   "Posición",
+   "Izquierda",
+   "Izquierda"
+  ],
+  [
+   "Posición",
+   "Derecha",
+   "Derecha"
+  ],
+  [
+   "Posición",
+   "Centro",
+   "Centro"
+  ],
+  [
+   "Posición",
+   "Detras",
+   "Detrás"
+  ],
+  [
+   "Posición",
+   "Delante",
+   "Delante"
+  ],
+  [
+   "Posición",
+   "Lejos",
+   "Lejos"
+  ],
+  [
+   "Posición",
+   "Cerca",
+   "Cerca"
+  ],
+  [
+   "Posición",
+   "Para",
+   "Para"
+  ],
+  [
+   "Posición",
+   "NoTeMuevas",
+   "No te muevas"
+  ],
+  [
+   "Posición",
+   "Esquiva",
+   "Esquiva"
+  ],
+  [
+   "Posición",
+   "Arriba",
+   "Arriba"
+  ],
+  [
+   "Posición",
+   "Abajo",
+   "Abajo"
+  ],
+  [
+   "Posición",
+   "Puerta",
+   "A la puerta"
+  ],
+  [
+   "Posición",
+   "Kitea",
+   "Kitea"
+  ],
+  [
+   "Marcas",
+   "Estrella",
+   "Estrella"
+  ],
+  [
+   "Marcas",
+   "Circulo",
+   "Círculo"
+  ],
+  [
+   "Marcas",
+   "Diamante",
+   "Diamante"
+  ],
+  [
+   "Marcas",
+   "Triangulo",
+   "Triángulo"
+  ],
+  [
+   "Marcas",
+   "Luna",
+   "Luna"
+  ],
+  [
+   "Marcas",
+   "Cuadrado",
+   "Cuadrado"
+  ],
+  [
+   "Marcas",
+   "Cruz",
+   "Cruz"
+  ],
+  [
+   "Marcas",
+   "Calavera",
+   "Calavera"
+  ],
+  [
+   "Marcas",
+   "Verde",
+   "Verde"
+  ],
+  [
+   "Marcas",
+   "Rojo",
+   "Rojo"
+  ],
+  [
+   "Marcas",
+   "Azul",
+   "Azul"
+  ],
+  [
+   "Marcas",
+   "Amarillo",
+   "Amarillo"
+  ],
+  [
+   "Marcas",
+   "Morado",
+   "Morado"
+  ],
+  [
+   "Tanques y sanadores",
+   "Provoca",
+   "Provoca"
+  ],
+  [
+   "Tanques y sanadores",
+   "CambioTanque",
+   "Cambio de tanque"
+  ],
+  [
+   "Tanques y sanadores",
+   "ProvocaArea",
+   "Provocación de área"
+  ],
+  [
+   "Tanques y sanadores",
+   "Defensivo",
+   "Defensivo"
+  ],
+  [
+   "Tanques y sanadores",
+   "MuroEscudo",
+   "Muro de escudo"
+  ],
+  [
+   "Tanques y sanadores",
+   "UltimaPosicion",
+   "Última posición"
+  ],
+  [
+   "Tanques y sanadores",
+   "Sana",
+   "Sana"
+  ],
+  [
+   "Tanques y sanadores",
+   "SanaTanque",
+   "Sana al tanque"
+  ],
+  [
+   "Tanques y sanadores",
+   "SanaBanda",
+   "Sana a la banda"
+  ],
+  [
+   "Tanques y sanadores",
+   "SinMana",
+   "Sin maná"
+  ],
+  [
+   "Tanques y sanadores",
+   "Mana",
+   "Maná"
+  ],
+  [
+   "Tanques y sanadores",
+   "Resucita",
+   "Resucita"
+  ],
+  [
+   "Tanques y sanadores",
+   "ResCombate",
+   "Resurrección de combate"
+  ],
+  [
+   "Apoyo",
+   "Heroismo",
+   "Heroísmo"
+  ],
+  [
+   "Apoyo",
+   "Ansia",
+   "Ansia de sangre"
+  ],
+  [
+   "Apoyo",
+   "Innervar",
+   "Innervar"
+  ],
+  [
+   "Apoyo",
+   "Supresion",
+   "Supresión de dolor"
+  ],
+  [
+   "Apoyo",
+   "Guardian",
+   "Espíritu guardián"
+  ],
+  [
+   "Apoyo",
+   "ManoProteccion",
+   "Mano de protección"
+  ],
+  [
+   "Apoyo",
+   "ManoSacrificio",
+   "Mano de sacrificio"
+  ],
+  [
+   "Apoyo",
+   "ManoLibertad",
+   "Mano de libertad"
+  ],
+  [
+   "Apoyo",
+   "Maestria",
+   "Dominio de auras"
+  ],
+  [
+   "Apoyo",
+   "Divina",
+   "Intervención divina"
+  ],
+  [
+   "Apoyo",
+   "Desvio",
+   "Redirección"
+  ],
+  [
+   "Apoyo",
+   "Secretos",
+   "Secretos del oficio"
+  ],
+  [
+   "Apoyo",
+   "Infusion",
+   "Infusión de poder"
+  ],
+  [
+   "Apoyo",
+   "Escarcha",
+   "Bloque de hielo"
+  ],
+  [
+   "Apoyo",
+   "Burbuja",
+   "Escudo divino"
+  ],
+  [
+   "Apoyo",
+   "Antimagia",
+   "Caparazón antimagia"
+  ],
+  [
+   "Apoyo",
+   "Totem",
+   "Tótem"
+  ],
+  [
+   "Apoyo",
+   "Piedra",
+   "Piedra de salud"
+  ],
+  [
+   "Apoyo",
+   "Pocion",
+   "Poción"
+  ],
+  [
+   "Apoyo",
+   "Trinket",
+   "Abalorio"
+  ],
+  [
+   "Apoyo",
+   "Enfriamientos",
+   "Enfriamientos"
+  ],
+  [
+   "Procs",
+   "Proc",
+   "Proc"
+  ],
+  [
+   "Procs",
+   "Instantaneo",
+   "Instantáneo"
+  ],
+  [
+   "Procs",
+   "Pirotecnia",
+   "Piroexplosión"
+  ],
+  [
+   "Procs",
+   "Proyectiles",
+   "Proyectiles arcanos"
+  ],
+  [
+   "Procs",
+   "Congelacion",
+   "Congelación cerebral"
+  ],
+  [
+   "Procs",
+   "ArteGuerra",
+   "Arte de la guerra"
+  ],
+  [
+   "Procs",
+   "Voragine",
+   "Vorágine"
+  ],
+  [
+   "Procs",
+   "EclipseSolar",
+   "Eclipse solar"
+  ],
+  [
+   "Procs",
+   "EclipseLunar",
+   "Eclipse lunar"
+  ],
+  [
+   "Procs",
+   "Diezmar",
+   "Diezmar"
+  ],
+  [
+   "Procs",
+   "Nucleo",
+   "Núcleo fundido"
+  ],
+  [
+   "Procs",
+   "Ocaso",
+   "Ocaso"
+  ],
+  [
+   "Procs",
+   "Contragolpe",
+   "Contragolpe"
+  ],
+  [
+   "Procs",
+   "Niebla",
+   "Niebla gélida"
+  ],
+  [
+   "Procs",
+   "MaquinaMatar",
+   "Máquina de matar"
+  ],
+  [
+   "Procs",
+   "MuerteSubita",
+   "Muerte súbita"
+  ],
+  [
+   "Procs",
+   "Golpe",
+   "Golpe"
+  ],
+  [
+   "Procs",
+   "Carga2",
+   "Fijar y cargar"
+  ],
+  [
+   "Procs",
+   "Claridad",
+   "Libre de lanzamiento"
+  ],
+  [
+   "Procs",
+   "Luz",
+   "Oleada de luz"
+  ],
+  [
+   "Recordatorios",
+   "NoLiberes",
+   "No liberes el espíritu"
+  ],
+  [
+   "Recordatorios",
+   "UsaPiedra",
+   "Usa la piedra de salud"
+  ],
+  [
+   "Recordatorios",
+   "VidaBaja",
+   "Vida baja"
+  ],
+  [
+   "Recordatorios",
+   "Agro",
+   "Tienes agro"
+  ],
+  [
+   "Recordatorios",
+   "SinAgro",
+   "Has perdido el agro"
+  ],
+  [
+   "Recordatorios",
+   "Bufo",
+   "Falta un beneficio"
+  ],
+  [
+   "Recordatorios",
+   "Comida",
+   "Falta comida"
+  ],
+  [
+   "Recordatorios",
+   "Frasco",
+   "Falta frasco"
+  ],
+  [
+   "Recordatorios",
+   "Reparar",
+   "Repara el equipo"
+  ],
+  [
+   "Recordatorios",
+   "BarraIncorrecta",
+   "Barra de acción incorrecta"
+  ],
+  [
+   "Recordatorios",
+   "Senal",
+   "Falta Señal de la Luz"
+  ],
+  [
+   "Recordatorios",
+   "EscudoSagrado",
+   "Falta Escudo sagrado"
+  ],
+  [
+   "Recordatorios",
+   "Marca",
+   "Usa Marca del cazador"
+  ],
+  [
+   "Recordatorios",
+   "Pestilencia",
+   "Pestilencia fallida"
+  ],
+  [
+   "Recordatorios",
+   "Listo",
+   "Listo"
+  ],
+  [
+   "Recordatorios",
+   "Bien",
+   "Bien hecho"
+  ],
+  [
+   "Recordatorios",
+   "Cuidado",
+   "Cuidado"
+  ],
+  [
+   "Recordatorios",
+   "Atencion",
+   "Atención"
+  ],
+  [
+   "Recordatorios",
+   "Ahora",
+   "Ahora"
+  ],
+  [
+   "Recordatorios",
+   "Pronto",
+   "Pronto"
+  ],
+  [
+   "Recordatorios",
+   "Wipe",
+   "Wipe, todos fuera"
+  ],
+  [
+   "Recordatorios",
+   "Victoria",
+   "Victoria"
+  ],
+  [
+   "Ciudadela",
+   "Profanar",
+   "Profanar"
+  ],
+  [
+   "Ciudadela",
+   "ProfanarPronto",
+   "Profanar pronto"
+  ],
+  [
+   "Ciudadela",
+   "Valkyr",
+   "Val'kyr"
+  ],
+  [
+   "Ciudadela",
+   "Horrores",
+   "Horrores tambaleantes"
+  ],
+  [
+   "Ciudadela",
+   "Espiritus",
+   "Espíritus enfurecidos"
+  ],
+  [
+   "Ciudadela",
+   "Transicion",
+   "Transición pronto"
+  ],
+  [
+   "Ciudadela",
+   "PlagaNecrotica",
+   "Plaga necrótica"
+  ],
+  [
+   "Ciudadela",
+   "BombaCinetica",
+   "Bomba cinética"
+  ],
+  [
+   "Ciudadela",
+   "Vortice",
+   "Vórtice potenciado"
+  ],
+  [
+   "Ciudadela",
+   "CambioPrincipe",
+   "Cambia de príncipe"
+  ],
+  [
+   "Ciudadela",
+   "MocoMaleable",
+   "Moco maleable"
+  ],
+  [
+   "Ciudadela",
+   "Gas",
+   "Gas acre"
+  ],
+  [
+   "Ciudadela",
+   "Babosa",
+   "Babosa pequeña"
+  ],
+  [
+   "Ciudadela",
+   "Asfixia",
+   "Bomba asfixiante"
+  ],
+  [
+   "Ciudadela",
+   "Hueso",
+   "Tormenta de huesos"
+  ],
+  [
+   "Ciudadela",
+   "Maldicion2",
+   "Maldición de torpor"
+  ],
+  [
+   "Ciudadela",
+   "DisipaMasa",
+   "Disipación en masa"
+  ],
+  [
+   "Ciudadela",
+   "Mago",
+   "Mago pronto"
+  ],
+  [
+   "Ciudadela",
+   "Sombras",
+   "Sombras sedientas"
+  ],
+  [
+   "Ciudadela",
+   "Pacto",
+   "Pacto de los Caídos"
+  ],
+  [
+   "Ciudadela",
+   "Mordisco",
+   "Mordisco vampírico"
+  ],
+  [
+   "Ciudadela",
+   "Tumba",
+   "Tumba de hielo"
+  ],
+  [
+   "Ciudadela",
+   "Inestable",
+   "Inestable"
+  ],
+  [
+   "Ciudadela",
+   "Misticos",
+   "Mísiles de escarcha"
+  ],
+  [
+   "Ciudadela",
+   "Portal",
+   "Portal"
+  ],
+  [
+   "Ciudadela",
+   "Nube",
+   "Nube de gas"
+  ],
+  [
+   "Ciudadela",
+   "Verde2",
+   "Moco verde"
+  ],
+  [
+   "Ciudadela",
+   "Rojo2",
+   "Moco rojo"
+  ]
+ ]
+}
