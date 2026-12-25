@@ -1,8 +1,8 @@
 ## Interface: 30300
 ## Title: |cffe8a33dPathwatch|r Media
-## Notes: El estudio de sonido e imagen de la Comunidad Wargames: letras, barras, fondos, bordes, alertas y voces en español para todos tus addons (también la Colección Wargames). Explorador, Taller, Narrador, Sonidos del juego, Mezclador, recordatorios con voz, letras del juego y utilidades para WeakAuras. /pwm
+## Notes: El estudio de sonido e imagen de la Comunidad Wargames: letras, barras, fondos, bordes, alertas y voces en español para todos tus addons (también la Colección Wargames). Explorador, Taller, Narrador, Sonidos del juego, Mezclador, recordatorios con voz, letras del juego, texto de combate y utilidades para WeakAuras. /pwm
 ## Author: Don Arequipa - Líder de la Comunidad Wargames
-## Version: 4.0.1
+## Version: 4.1.0
 ## X-License: Todos los derechos reservados (ver LICENCIA.txt)
 ## X-Copyright: Copyright (c) 2026 Don Arequipa - Líder de la Comunidad Wargames
 ## IconTexture: Interface\AddOns\Pathwatch Media\Media\Interfaz\Logo
@@ -27,6 +27,8 @@ Core\Procs.lua
 Core\Avisos.lua
 Core\Eventos.lua
 Core\Mezclador.lua
+Core\Perfiles.lua
+Core\Combate.lua
 
 UI\Estilo.lua
 UI\Ventana.lua
@@ -36,4 +38,5 @@ UI\Voces.lua
 UI\Taller.lua
 UI\Sonido.lua
 UI\MisMedios.lua
+UI\Combate.lua
 UI\Opciones.lua

@@ -19,9 +19,9 @@ UI.GRUPOS = {
 local GRUPO_DE = {
     inicio = "medios", explorador = "medios", taller = "medios", mios = "medios",
     voces = "sonido", narrador = "sonido", eventos = "sonido", mezclador = "sonido", avisos = "sonido",
-    letras = "interfaz", wa = "interfaz", ajustes = "interfaz",
+    combate = "interfaz", letras = "interfaz", wa = "interfaz", ajustes = "interfaz",
 }
-local ORDEN = { "inicio", "explorador", "taller", "mios", "voces", "narrador", "eventos", "mezclador", "avisos", "letras", "wa", "ajustes" }
+local ORDEN = { "inicio", "explorador", "taller", "mios", "voces", "narrador", "eventos", "mezclador", "avisos", "combate", "letras", "wa", "ajustes" }
 
 -- Registra una página: construir(marco) se llama la primera vez que se abre
 function UI:Pagina(clave, titulo, icono, construir, desc)

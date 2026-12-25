@@ -6,10 +6,10 @@
 
 Una biblioteca de letras, barras, fondos, bordes, sonidos y voces en español que pueden usar todos tus addons compatibles.
 
-![versión](https://img.shields.io/badge/versión-4.0.1-blue) ![WoW](https://img.shields.io/badge/WoW-3.3.5a-orange) ![idioma](https://img.shields.io/badge/idioma-español-green)
+![versión](https://img.shields.io/badge/versión-4.1.0-blue) ![WoW](https://img.shields.io/badge/WoW-3.3.5a-orange) ![idioma](https://img.shields.io/badge/idioma-español-green)
 
 > [!NOTE]
-> **[Descargar la versión 4.0.1](https://github.com/kiljaiden/PathwatchMedia/releases/latest)**
+> **[Descargar la versión 4.1.0](https://github.com/kiljaiden/PathwatchMedia/releases/latest)**
 
 <p align="center">
   <img src="captura.png" alt="Pathwatch Media en el juego" width="900">
