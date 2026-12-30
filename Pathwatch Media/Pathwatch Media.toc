@@ -2,7 +2,7 @@
 ## Title: |cffe8a33dPathwatch|r Media
 ## Notes: El estudio de sonido e imagen de la Comunidad Wargames: letras, barras, fondos, bordes, alertas y voces en español para todos tus addons (también la Colección Wargames). Explorador, Taller, Narrador, Sonidos del juego, Mezclador, recordatorios con voz, letras del juego, texto de combate y utilidades para WeakAuras. /pwm
 ## Author: Don Arequipa - Líder de la Comunidad Wargames
-## Version: 4.1.0
+## Version: 4.1.1
 ## X-License: Todos los derechos reservados (ver LICENCIA.txt)
 ## X-Copyright: Copyright (c) 2026 Don Arequipa - Líder de la Comunidad Wargames
 ## IconTexture: Interface\AddOns\Pathwatch Media\Media\Interfaz\Logo
